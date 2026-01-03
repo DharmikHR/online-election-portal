@@ -1,0 +1,122 @@
+/* src/Homepage/footer.css */
+
+.footer {
+  background-color: #222831; /* A professional dark blue-gray */
+  color: #eeeeee;
+  padding: 60px 0 20px 0;
+  font-family: 'Inter', sans-serif;
+  border-top: 4px solid #007bff; /* A blue accent line */
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 220px;
+  margin: 20px;
+}
+
+.footer-column.logo-column {
+  flex-basis: 100%; /* Full width on smaller screens */
+  max-width: 300px;
+}
+
+.footer-logo-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.footer-logo-img {
+  height: 50px;
+  width: 50px;
+  margin-right: 15px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+.footer-logo-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.footer-column p {
+  line-height: 1.7;
+  color: #cfcfcf;
+}
+
+.footer-column h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 25px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+/* Underline effect for headings */
+.footer-column h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 50px;
+  background-color: #007bff;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+  color: #cfcfcf;
+  text-decoration: none;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #007bff;
+  padding-left: 5px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 40px auto 0 auto;
+  padding: 20px 20px 0 20px;
+  border-top: 1px solid #393e46;
+  font-size: 14px;
+  color: #9a9a9a;
+}
+
+.social-icons a {
+  color: #cfcfcf;
+  margin-left: 20px;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #007bff;
+}
+
+.social-icons {
+  display: flex; /* This is the only line you need to add */
+}

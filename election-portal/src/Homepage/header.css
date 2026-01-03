@@ -1,0 +1,178 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #f5f1ea;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10000; 
+  transition: top 0.4s ease;
+  color: white; 
+  box-sizing: border-box;
+  overflow: visible; 
+}
+
+.header.hide {
+  top: -100px;
+  position: fixed;
+}
+
+.header.show {
+  top: 0;
+  position: fixed;
+}
+
+.logo {
+  font-size: 20px;
+  align-items: center;
+  text-decoration: none;
+  display: flex;            /* ✅ Ensure items are side-by-side */
+  flex-direction: row;
+}
+
+.logo-img {
+  height: 40px;
+  width: auto;
+  vertical-align: middle;
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 0px;
+  margin: 1px;
+}
+
+.logo-text {
+  margin-left: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #015A96; 
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  position: relative;
+  z-index: 9999; 
+  overflow: visible; 
+}
+
+.navbar a {
+  color: black;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background 0.3s;
+  font-size: 16px;
+  white-space: nowrap; 
+}
+
+.navbar a:hover {
+  background-color: #e0d8c4;
+}
+
+
+
+/* User menu and dropdown */
+
+.user-menu-text {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px; /* Adjust as needed */
+  padding: 8px 12px; /* Add padding here that was on the parent */
+  border-radius: 4px;
+}
+.user-menu {
+  position: relative; 
+  display: inline-block;
+  cursor: pointer;
+  color: black; 
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: background 0.3s;
+  font-weight: normal; 
+  white-space: nowrap; 
+  overflow: visible; 
+  text-overflow: ellipsis; 
+  max-width: 180px;
+  text-align: left;
+  z-index: 1000; 
+}
+
+.dropdown-content {
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1001; 
+  top: calc(100% + 5px); 
+  left: 0;
+  border-radius: 4px;
+  overflow: hidden; 
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  transition: background-color 0.3s ease;
+  font-size: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.dropdown-content a:last-child {
+  border-bottom: none;
+}
+
+.dropdown-content a:hover {
+  background-color: #e0d8c4;
+  color: #015A96;
+}
+
+/* Responsive for mobile screens */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    position: static;
+    z-index: auto;
+  }
+
+  .navbar a {
+    width: 100%;
+  }
+
+  .user-menu {
+    width: 100%;
+    text-align: left;
+    margin-top: 10px;
+    max-width: none;
+    z-index: auto;
+  }
+
+  .dropdown-content {
+    position: relative; 
+    top: auto;
+    left: auto;
+    width: 100%;
+    box-shadow: none;
+    border-top: 1px solid #eee;
+    margin-top: 0;
+    border-radius: 0;
+    z-index: auto;
+  }
+}

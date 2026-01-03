@@ -1,0 +1,183 @@
+/* Import Tailwind base, components, and utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* General App Layout */
+.app-container {
+  @apply flex h-screen bg-gray-100 font-inter;
+}
+/* src/adminpage/admindashboard.css */
+
+.custom-select {
+  /* Remove default browser appearance, including the arrow */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+
+  /* Add our own custom arrow icon as a background image */
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 0.5rem center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+  min-width: 60px;
+}
+
+
+/* Sidebar */
+.sidebar {
+  @apply bg-gray-800 text-white w-64 space-y-6 py-7 px-2 absolute inset-y-0 left-0;
+}
+
+.sidebar-open {
+  @apply translate-x-0;
+}
+
+.sidebar-closed {
+  @apply -translate-x-full;
+}
+
+.sidebar-header {
+  @apply flex items-center justify-between px-4;
+}
+
+.sidebar-title {
+  @apply text-2xl font-semibold;
+}
+
+.sidebar-toggle-button {
+  @apply md:hidden text-white focus:outline-none;
+}
+
+/* User Profile */
+.user-profile {
+  @apply flex items-center px-4 mt-6;
+}
+
+.user-avatar {
+  @apply w-10 h-10 rounded-full border-2 border-gray-400;
+}
+
+.user-info {
+  @apply ml-3;
+}
+
+.user-name {
+  @apply font-medium text-lg;
+}
+
+.user-status {
+  @apply text-sm text-green-400;
+}
+
+/* Navigation Menu */
+.navigation-menu {
+  @apply mt-8;
+}
+
+.nav-section-title {
+  @apply px-4 text-gray-400 text-xs uppercase tracking-wider mb-2;
+}
+
+.nav-item {
+  @apply flex items-center py-2 px-4 rounded-md text-gray-300 hover:bg-gray-700 hover:text-white;
+}
+
+.nav-item-active {
+  @apply bg-gray-700 text-white;
+}
+
+/* Main Content Area */
+.main-content-area {
+  @apply flex-1 flex flex-col overflow-hidden;
+}
+
+/* Top Navigation Bar */
+.top-navbar {
+  @apply flex items-center justify-between bg-white shadow-md p-4 sticky top-0 z-10;
+}
+
+.top-navbar-toggle-button {
+  @apply text-gray-600 focus:outline-none md:hidden mr-4;
+}
+
+.top-navbar-title {
+  @apply text-2xl font-semibold text-gray-800;
+}
+
+.top-navbar-breadcrumb {
+  @apply text-gray-600 text-sm hidden sm:block;
+}
+
+/* Dashboard Content */
+.dashboard-main {
+  @apply flex-1 overflow-x-hidden overflow-y-auto bg-gray-100 p-6;
+}
+
+/* Summary Cards */
+.summary-cards-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8;
+}
+
+.summary-card {
+  @apply text-white rounded-lg shadow-md p-6 flex flex-col justify-between;
+}
+
+.summary-card-header {
+  @apply flex items-center justify-between mb-4;
+}
+
+.summary-card-value {
+  @apply text-5xl font-bold;
+}
+
+.summary-card-icon {
+  @apply p-2 rounded-full bg-white bg-opacity-20;
+}
+
+.summary-card-title {
+  @apply text-lg font-medium mb-2;
+}
+
+.summary-card-link {
+  @apply flex items-center text-sm hover:underline;
+}
+
+/* Votes Tally Section */
+.votes-tally-section {
+  @apply bg-white rounded-lg shadow-md p-6 relative;
+}
+
+.votes-tally-header {
+  @apply flex justify-between items-center mb-4;
+}
+
+.votes-tally-title {
+  @apply text-xl font-semibold text-gray-800;
+}
+
+.print-button {
+  @apply bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-md flex items-center shadow-md;
+}
+
+.votes-position-title-wrapper {
+  @apply mb-4;
+}
+
+.votes-position-title {
+  @apply text-lg font-medium text-gray-700;
+}
+
+.bar-chart-placeholder {
+  @apply h-64 bg-gray-200 rounded-md flex items-end overflow-hidden;
+}
+
+.bar-chart-bar {
+  @apply bg-blue-500 w-1/2 h-full rounded-md mx-1; /* Adjust width and margin as needed */
+}
+
+.bar-chart-labels {
+  @apply flex justify-between mt-2 text-gray-600 text-sm;
+}
+
+label { display: block !important; }

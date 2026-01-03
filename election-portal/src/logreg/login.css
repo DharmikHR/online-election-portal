@@ -1,0 +1,251 @@
+.login-body {
+    background-image: url(../assets/loginimg.jpeg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    /* Prevent scrollbars during transitions */
+}
+
+.login-conatiner {
+    background: rgba(255, 255, 255, 0.08);
+    /* Frosted glass effect */
+    backdrop-filter: blur(15px);
+    padding: 60px;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+    width: 550px;
+    position: relative;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    /* Smooth transitions */
+    opacity: 1;
+    transform: translateY(30px);
+}
+
+form {
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes moveParticles {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    100% {
+        transform: translate(-20px, -20px);
+    }
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: rgb(12, 1, 1);
+    font-weight: 600;
+    letter-spacing: 1px;
+    /* Subtle letter spacing */
+}
+
+.form-group {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+label {
+    position: absolute;
+    top: 12px;
+    left: 15px;
+    pointer-events: none;
+    padding-left: 25px;
+    color: rgb(12, 1, 1);
+    /* Slightly less opaque label */
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: calc(100% - 30px);
+    padding: 15px;
+    padding-left: 50px;
+    /* Space for icon */
+    border: none;
+    border-bottom: 1px solid rgba(7, 0, 0, 0.4);
+    background: rgba(255, 255, 255, 0.05);
+    color: rgb(12, 1, 1);
+    border-radius: 8px;
+    /* Slightly more rounded inputs */
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    width: 89%;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+textarea:focus {
+    border-bottom-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.15);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+input[type="text"]::placeholder,
+input[type="email"]::placeholder,
+input[type="password"]::placeholder,
+textarea::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+    /* Less opaque placeholder */
+}
+
+input[type="text"]:focus+label,
+input[type="email"]:focus+label,
+input[type="password"]:focus+label,
+textarea:focus+label {
+    transform: translateY(-25px);
+    color: #007bff;
+}
+
+input[type="text"]:not(:placeholder-shown)+label,
+input[type="email"]:not(:placeholder-shown)+label,
+input[type="password"]:not(:placeholder-shown)+label,
+textarea:not(:placeholder-shown)+label {
+    transform: translateY(-25px);
+    color: rgb(12, 1, 1);
+}
+
+.login-btn {
+    background: linear-gradient(to right, #007bff, #0056b3);
+    color: #fff;
+    padding: 16px 25px ;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 17px;
+    font-weight: 500;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    width: 100%;
+    /* Full width .login-btn */
+}
+
+.login-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+.contact-info {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.contact-info a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #0056b3;
+}
+
+.input-icon {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: rgb(15, 0, 0);
+    font-size: 18px;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.login-link a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: rgb(12, 1, 1);
+    font-size: 18px;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+
+#lab1 {
+    top: 30px;
+    position: absolute;
+    padding-left: 45px;
+    pointer-events: all !important;
+    color: rgb(12, 1, 1);
+    /* Slightly less opaque label */
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.titleabc{
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 35px;
+}
+
+#lab2 {
+    top: 30px;
+    left: 220px;
+    position: absolute;
+    padding-left: 25px;
+    pointer-events: all !important;
+    color: rgb(12, 1, 1);
+    /* Slightly less opaque label */
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+h3 {
+    margin-left: 5px;
+    margin-bottom: 65px;
+    color: rgb(12, 1, 1);
+    font-weight: 600;
+    letter-spacing: 1px;
+    /* Subtle letter spacing */
+}
+
+
+
+
+
+.input-icon {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: rgb(15, 0, 0);
+    font-size: 18px;
+}
+/* NEW: Styles for is-invalid class on inputs */
+.is-invalid {
+  border-bottom-color: #e74c3c !important; /* Red border on invalid inputs */
+}
+.error-message {
+  color: red;
+  font-size: 0.85em;
+  margin-top: 5px;
+  display: block;
+}

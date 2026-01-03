@@ -1,0 +1,121 @@
+/* Page container */
+.vp-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+  background: #fff;
+}
+
+/* Top bar (back + title) */
+.vp-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.vp-title {
+  margin: 0;
+  font-weight: 800;
+  font-size: 1.75rem;
+  color: #0f172a;
+}
+.vp-back {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #1f2937;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.vp-back:hover { background: #f3f4f6; }
+
+/* Card shell */
+.vp-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 1px 1px rgba(0,0,0,.04), 0 8px 20px rgba(2,6,23,.05);
+  margin-bottom: 16px;
+}
+
+/* Meta block */
+.vp-meta { display: grid; gap: 6px; color: #374151; }
+
+/* Sub-title */
+.vp-subtitle { margin: 0 0 10px; font-size: 1rem; font-weight: 700; color: #111827; }
+
+/* Candidate list */
+
+.vp-list{
+  margin:0;
+  padding:0;
+  list-style:none;
+
+  /* Use our own layout, not any global .row/.col floats */
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+
+  /* Guard against inherited positioning/floats */
+  position:relative;
+}
+.vp-list > li{display:block;width:100%}
+
+/* Make sure nothing inside a row escapes the card due to global styles */
+.vp-row,
+.vp-row * {
+  position: static !important;
+  float: none !important;
+  pointer-events: auto !important;
+}
+
+/* Candidate row */
+.vp-row{
+  width:100%;
+  box-sizing:border-box;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:10px 12px;
+  background:#fff;
+  transition:background .2s ease, box-shadow .2s ease, transform .04s ease;
+  cursor:pointer;
+}
+.vp-row:hover{background:#f9fafb;box-shadow:0 10px 20px rgba(2,6,23,.06);transform:translateY(-1px)}
+
+/* Controls & pieces align predictably */
+.vp-radio{width:18px;height:18px;accent-color:#2563eb;flex:0 0 auto;cursor: pointer;}
+.vp-avatar{
+  width:44px;height:44px;border-radius:50%;
+  object-fit:cover;border:1px solid #e5e7eb;background:#fff;
+  flex:0 0 44px;
+}
+.vp-avatar--placeholder{
+  display:grid;place-items:center;
+  background:#eef2ff;color:#1e3a8a;font-weight:800;
+  border:1px solid #c7d2fe;border-radius:50%;
+  width:44px;height:44px;flex:0 0 44px;
+}
+.vp-name{font-weight:600;color:#0f172a;flex:1 1 auto}
+
+/* Alerts & actions (unchanged) */
+.vp-alert{margin-top:12px;padding:10px 12px;border-radius:10px;border:1px solid transparent}
+.vp-alert--success{background:#f0fdf4;border-color:#86efac;color:#166534}
+.vp-alert--error{background:#fff7f7;border-color:#fecaca;color:#b91c1c}
+.vp-actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:flex-end}
+.vp-btn{border:1px solid #e5e7eb;background:#fff;color:#1f2937;padding:10px 16px;border-radius:10px;cursor:pointer;text-decoration:none;font-weight:600}
+.vp-btn:hover{background:#f3f4f6}
+.vp-btn--primary{color:#fff;background:#2563eb;border-color:#1d4ed8}
+.vp-btn--primary:hover{background:#1e40af}
+.vp-btn[disabled]{opacity:.6;cursor:not-allowed}
+.vp-msg{padding:10px 12px;border:1px solid #e5e7eb;border-radius:10px;background:#fff;color:#374151}
+.vp-msg--error{border-color:#fecaca;background:#fff7f7;color:#b91c1c}
+
+@media (max-width:480px){
+  .vp-title{font-size:1.4rem}
+  .vp-avatar,.vp-avatar--placeholder{width:40px;height:40px;flex:0 0 40px}
+}

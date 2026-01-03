@@ -1,0 +1,53 @@
+/* Wrapper */
+.cand-wrap { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+
+/* Top */
+.cand-top { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.cand-back, .cand-home { background: transparent; border: 1px solid #ddd; padding: 6px 12px; border-radius: 8px; cursor: pointer; text-decoration: none; color: #333; }
+.cand-back:hover, .cand-home:hover { background: #f7f7f7; }
+
+/* Header */
+.cand-header { text-align: center; margin-bottom: 20px; }
+.cand-title { font-size: 28px; font-weight: 800; margin: 0; }
+.cand-sub { color: #666; margin: 8px 0 16px; }
+.cand-search { width: 100%; max-width: 420px; display: block; margin: 0 auto; padding: 10px 12px; border: 1px solid #ddd; border-radius: 10px; }
+
+/* Messages */
+.cand-msg { text-align: center; color: #444; margin: 24px 0; }
+.cand-msg--error { color: #c03; }
+
+/* Grid */
+.cand-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 900px) { .cand-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .cand-grid { grid-template-columns: 1fr; } }
+
+.cand-card { background: #fff; border: 1px solid #eee; border-radius: 16px; padding: 12px; cursor: pointer; text-align: left; transition: transform .15s ease, box-shadow .15s ease; }
+.cand-card:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(0,0,0,.08); }
+
+.cand-photoWrap { width: 100%; aspect-ratio: 16/10; border-radius: 12px; overflow: hidden; background: #fafafa; }
+.cand-photo { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cand-photo--placeholder { background: linear-gradient(135deg, #f0f3ff, #f7f7f7); }
+
+.cand-body { padding: 10px 2px 2px; }
+.cand-name { font-weight: 700; font-size: 18px; margin: 2px 0 4px; color: #0e1a3a; }
+.cand-party { color: #475569; font-size: 14px; margin-bottom: 6px; }
+.cand-intro { color: #334155; font-size: 14px; line-height: 1.4; }
+
+/* Modal */
+.cand-modal { position: fixed; inset: 0; background: rgba(0,0,0,.35); display: grid; place-items: center; padding: 20px; z-index: 40; }
+.cand-modal__panel { width: 100%; max-width: 780px; background: #fff; border-radius: 16px; padding: 18px; position: relative; }
+.cand-modal__close { position: absolute; right: 12px; top: 8px; background: transparent; border: 0; font-size: 24px; cursor: pointer; color: #666; }
+.cand-modal__head { display: flex; gap: 16px; align-items: center; margin-bottom: 12px; }
+.cand-modal__photo { width: 96px; height: 96px; border-radius: 12px; object-fit: cover; background: #f7f7f7; }
+.cand-modal__name { margin: 0 0 4px; }
+.cand-modal__party { color: #475569; }
+
+.cand-section { margin-top: 12px; }
+.cand-section__title { font-weight: 700; margin-bottom: 6px; }
+.cand-list { margin: 0; padding-left: 18px; }
+.cand-list li { margin: 4px 0; }
+
+.cand-modal__actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 16px; }
+.cand-btn { background: #e5e7eb; border: 0; padding: 8px 12px; border-radius: 10px; cursor: pointer; }
+.cand-btn--primary { background: #2563eb; color: #fff; }
+.cand-btn:hover { filter: brightness(.98); }
